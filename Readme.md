@@ -178,6 +178,10 @@ Repo: [Fake Store webáruház – GitHub](https://github.com/csefikatalin/fakest
 
 **Részletes leírás:** [Fake Store webáruház és az API-végpontok – fetch POST](06_adatkuldes_post.md)
 
+### Adatok lekérése és küldése GraphQL használata esetén
+
+**Részletes leírás:** [GraphQL](06_graphQL.md)
+
 ### Single-page alkalmazás készítése React Router segítségével
 
 **Részletes leírás:** [React Router használata és publikálás GitHub Pagesre](07_react_router_es_publikalas.md)
